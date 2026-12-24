@@ -14,3 +14,6 @@ data/
 code/flame/FLAME2020
 .vscode
 preprocess/Grounded-Segment-Anything/GroundingDINO/build/*
+third_party/pytorch3d/build/
+third_party/pytorch3d/*.egg-info/
+third_party/pytorch3d/pytorch3d/*.so

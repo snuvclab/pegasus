@@ -44,10 +44,12 @@ We need many modified open-source modules, so please make the directory (e.g., $
 mkdir -p $HOME/GitHub/
 cd $HOME/GitHub/
 git clone https://github.com/snuvclab/pegasus.git
-cd ./scripts
+cd ./pegasus/scripts
 sudo chmod a+x ./install_conda.sh
 ./install_conda.sh
 ```
+The script also compiles PyTorch3D from `./third_party/pytorch3d`. It is the version that PointAvatar modified ([`point-avatar`](https://github.com/zhengyuf/pytorch3d/tree/ef70d261e68725ef9ebfa7903ca29ba3be0cd17a) branch, based on 0.6.2). PEGASUS does not run with the official PyTorch3D, because it needs the point weights that this version returns.
+
 Dockerfile will be provided soon.
 
 ### Downloads

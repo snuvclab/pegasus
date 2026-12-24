@@ -11,12 +11,8 @@ conda activate $env_name
 
 pip install torch==1.11.0+cu113 torchvision==0.12.0+cu113 torchaudio==0.11.0 --extra-index-url https://download.pytorch.org/whl/cu113
 export FORCE_CUDA=1
-cd $HOME/GitHub/
-git clone https://github.com/HyunsooCha/pytorch3d_pointavatar.git
-cd $HOME/GitHub/pytorch3d_pointavatar
-git switch point-avatar
-pip install -e .
 cd $HOME/GitHub/$env_name
+pip install --no-build-isolation -e ./third_party/pytorch3d
 pip install -r ./scripts/requirement.txt
 python -m pip install -e ./preprocess/Grounded-Segment-Anything/segment_anything
 python -m pip install -e ./preprocess/Grounded-Segment-Anything/GroundingDINO
