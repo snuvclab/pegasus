@@ -11,7 +11,7 @@
     Seoul National University
 </div>
 <div>
-    <a href='https://snuvclab.github.io/pegasus/'>CVPR 2024</a>
+    <a href='https://snuvclab.github.io/PEGASUS/'>CVPR 2024</a>
 </div>
 <div>
 
@@ -23,7 +23,7 @@
 <h4>TL;DR</h4>
 <h5>PEGASUS builds a personalized generative 3D face avatar from monocular video sources.</h5>
 
-### [Paper](https://arxiv.org/abs/2402.10636) | [Project Page](https://snuvclab.github.io/pegasus/)
+### [Paper](https://arxiv.org/abs/2402.10636) | [Project Page](https://snuvclab.github.io/PEGASUS/)
 
 <br>
 <tr>
@@ -43,8 +43,8 @@ We need many modified open-source modules, so please make the directory (e.g., $
 ```
 mkdir -p $HOME/GitHub/
 cd $HOME/GitHub/
-git clone https://github.com/snuvclab/pegasus.git
-cd ./pegasus/scripts
+git clone https://github.com/snuvclab/PEGASUS.git
+cd ./PEGASUS/scripts
 sudo chmod a+x ./install_conda.sh
 ./install_conda.sh
 ```

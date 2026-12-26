@@ -17,7 +17,7 @@ import natsort
 from tqdm import tqdm
 
 
-def image_matting(input_path, output_path, ckpt_path='{}/GitHub/pegasus/preprocess/MODNet/pretrained/modnet_webcam_portrait_matting.ckpt'.format(os.path.expanduser("~"))):
+def image_matting(input_path, output_path, ckpt_path='{}/GitHub/PEGASUS/preprocess/MODNet/pretrained/modnet_webcam_portrait_matting.ckpt'.format(os.path.expanduser("~"))):
 
     # check input arguments
     if not os.path.exists(input_path):
@@ -105,7 +105,7 @@ def image_matting(input_path, output_path, ckpt_path='{}/GitHub/pegasus/preproce
 
 
 
-def image_matting_output_array(input_path, ckpt_path='{}/GitHub/pegasus/preprocess/MODNet/pretrained/modnet_webcam_portrait_matting.ckpt'.format(os.path.expanduser("~"))):
+def image_matting_output_array(input_path, ckpt_path='{}/GitHub/PEGASUS/preprocess/MODNet/pretrained/modnet_webcam_portrait_matting.ckpt'.format(os.path.expanduser("~"))):
 
     # check input arguments
     if not os.path.exists(input_path):

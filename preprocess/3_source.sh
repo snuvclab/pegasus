@@ -3,7 +3,7 @@
 # Things that you should modify
 device=4
 object_name='original'
-path=$HOME/'GitHub/pegasus/data/datasets'
+path=$HOME/'GitHub/PEGASUS/data/datasets'
 source_human='Hyunsoo_Cha_Orange'
 target_humans='Hyunsoo_Cha_Orange'
 ########################################################
@@ -19,7 +19,7 @@ do
         video_names="$video_names ${object_name}_${target}.mp4"
     fi
 done
-path_preprocess=$HOME/'GitHub/pegasus/preprocess/'
+path_preprocess=$HOME/'GitHub/PEGASUS/preprocess/'
 path_modnet=$path_preprocess/'MODNet'
 modnet_ckpt_path=$path_modnet/'pretrained/modnet_webcam_portrait_matting.ckpt'
 export CUDA_VISIBLE_DEVICES=$device

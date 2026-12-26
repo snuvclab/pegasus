@@ -4,7 +4,7 @@ set -e
 # Things you need to modify
 device=5
 subject_name='original_db'
-path=$HOME/'GitHub/pegasus/data/datasets'
+path=$HOME/'GitHub/PEGASUS/data/datasets'
 video_names='Yura1.mp4 Yura2.mp4'
 resize=512
 fps=1
@@ -16,7 +16,7 @@ cy=253.231895
 global_trans=False # NOTE The case where 'False' is needed is when the camera needs to move back and forth. If not, and both the camera and the user are fixed, it is much better to set it to 'True'.
 ########################################################
 video_folder=$path/$subject_name
-home_preprocess=$HOME/'GitHub/pegasus/preprocess'
+home_preprocess=$HOME/'GitHub/PEGASUS/preprocess'
 path_modnet=$home_preprocess'/MODNet'
 path_deca=$home_preprocess'/DECA'
 path_parser=$home_preprocess'/face-parsing.PyTorch'

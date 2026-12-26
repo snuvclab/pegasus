@@ -1,7 +1,7 @@
 #!/bin/bash
 # This code is heavily based on DECA https://github.com/yfeng95/DECA/blob/master/fetch_data.sh
 
-home_pegasus=$HOME/GitHub/pegasus
+home_pegasus=$HOME/GitHub/PEGASUS
 home_deca=$home_pegasus/preprocess/DECA
 
 urle () { [[ "${1}" ]] || return 1; local LANG=C i x; for (( i = 0; i < ${#1}; i++ )); do x="${1:i:1}"; [[ "${x}" == [a-zA-Z0-9.~-] ]] && echo -n "${x}" || printf '%%%02X' "'${x}"; done; echo; }

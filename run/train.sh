@@ -4,7 +4,7 @@ source $HOME/anaconda3/etc/profile.d/conda.sh
 conda activate
 conda activate pegasus
 
-cd $HOME/GitHub/pegasus/code
+cd $HOME/GitHub/PEGASUS/code
 device=4,5,6,7
 export CUDA_VISIBLE_DEVICES=$device
 

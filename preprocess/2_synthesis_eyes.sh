@@ -3,7 +3,7 @@
 # Things that you should modify
 device=4
 object_name='eyes'
-path=$HOME/'GitHub/pegasus/data/datasets'
+path=$HOME/'GitHub/PEGASUS/data/datasets'
 source_human='Hyunsoo_Cha_Orange'
 target_humans='Chloe_Grace_Moretz' # John_Krasinski
 ########################################################
@@ -19,7 +19,7 @@ do
         video_names="$video_names ${object_name}_${target}.mp4"
     fi
 done
-path_preprocess=$HOME/'GitHub/pegasus/preprocess/'
+path_preprocess=$HOME/'GitHub/PEGASUS/preprocess/'
 path_modnet=$path_preprocess/'MODNet'
 modnet_ckpt_path=$path_modnet/'pretrained/modnet_webcam_portrait_matting.ckpt'
 export CUDA_VISIBLE_DEVICES=$device
@@ -43,8 +43,8 @@ do
   IFS='.' read -r -a array <<< $video
   target=${video#*${object_name}_}
   target=${target%.mp4}
-  cp -r "$HOME/GitHub/pegasus/data/experiments/original_db/original_db/${target}/eval/${source_human}/epoch_"*"_default_rendering_${source_human}/rgb_erode_dilate" "$video_folder/$subject_name/"${array[0]}"/image_rendering"
-  cp -r "$HOME/GitHub/pegasus/data/experiments/original_db/original_db/${target}/eval/${source_human}/epoch_"*"_default_rendering_${source_human}/normal_erode_dilate" "$video_folder/$subject_name/"${array[0]}"/normal_rendering"
+  cp -r "$HOME/GitHub/PEGASUS/data/experiments/original_db/original_db/${target}/eval/${source_human}/epoch_"*"_default_rendering_${source_human}/rgb_erode_dilate" "$video_folder/$subject_name/"${array[0]}"/image_rendering"
+  cp -r "$HOME/GitHub/PEGASUS/data/experiments/original_db/original_db/${target}/eval/${source_human}/epoch_"*"_default_rendering_${source_human}/normal_erode_dilate" "$video_folder/$subject_name/"${array[0]}"/normal_rendering"
 done
 echo "[INFO] segment object."
 cd $path_preprocess
