@@ -1,0 +1,32 @@
+PEGASUS
+Copyright 2026 The PEGASUS Authors
+
+The PEGASUS authors release their contributions and the work as a whole under
+the Academic Research License 1.0 (LICENSE). Third-party material remains
+subject to its own terms.
+
+This change does not revoke rights previously granted under the
+Apache License 2.0 (LICENSE-APACHE).
+
+PEGASUS builds on PointAvatar and IMavatar. The project license grants no
+additional rights in upstream code, models or data. The current PointAvatar
+license prohibits redistribution of material covered by it. Check the
+license that accompanied your specific revision before redistributing it.
+
+PointAvatar (Max Planck, non-commercial scientific research)
+    https://github.com/zhengyuf/PointAvatar/blob/master/LICENSE
+IMavatar (MIT)
+    https://github.com/zhengyuf/IMavatar/blob/main/LICENSE
+FLAME 2020 (separate non-commercial license)
+    https://flame.is.tue.mpg.de/modellicense.html
+DECA
+    https://github.com/yfeng95/DECA
+PyTorch3D (BSD 3-Clause and separate third-party notices)
+    third_party/pytorch3d/LICENSE
+    third_party/pytorch3d/LICENSE-3RD-PARTY
+Face parsing (MIT)
+    preprocess/face-parsing.PyTorch/LICENSE
+Grounded Segment Anything, GroundingDINO and Segment Anything (Apache 2.0)
+    preprocess/Grounded-Segment-Anything/LICENSE
+    preprocess/Grounded-Segment-Anything/GroundingDINO/LICENSE
+    preprocess/Grounded-Segment-Anything/segment_anything/LICENSE

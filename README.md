@@ -122,7 +122,14 @@ We plan to release the pretrained model soon.
 ```
 
 ## License
-Codes are available only for non-commercial research purposes.
+
+PEGASUS is available for non-commercial academic research, teaching and study under the [Academic Research License 1.0](LICENSE).
+
+- Commercial use of the work or its results, including paid work and internal company use, requires written permission from the authors.
+- Get consent before altering or animating an image of a real person. Label shared AI-generated images, video and audio.
+- Share modifications under the same license, retain the license and notices, and state what changed.
+
+See [NOTICE](NOTICE) for third-party terms. Rights previously granted under the [Apache License 2.0](LICENSE-APACHE) remain in effect.
 
 ## Acknowledgement
 Our project is built based on PointAvatar. We sincerely thank the authors of
